@@ -34,6 +34,8 @@ Game không nhắm tới trẻ em dưới 13 tuổi. Quảng cáo được giớ
 
 Nếu có câu hỏi về chính sách này, hãy mở một mục mới tại [trang Issues](https://github.com/huongtran84/neatnik-privacy/issues).
 
+Xem thêm: [Hỗ trợ](support/) · [Điều khoản sử dụng](terms/)
+
 ---
 
 # Neatnik – Privacy Policy
@@ -67,3 +69,5 @@ In regions where consent is required (for example the EU, the UK and Switzerland
 ## Contact
 
 If you have questions about this policy, open an issue on the [Issues page](https://github.com/huongtran84/neatnik-privacy/issues).
+
+See also: [Support](support/) · [Terms of Use](terms/)
