@@ -5,7 +5,7 @@ permalink: /support/
 
 # Neatnik – Hỗ trợ
 
-Cần giúp đỡ, muốn báo lỗi hay góp ý? Hãy mở một mục mới tại [trang Issues](https://github.com/huongtran84/neatnik-privacy/issues/new) và ghi rõ máy bạn dùng (ví dụ iPhone 15, iOS 26 hoặc Samsung A54, Android 15), phiên bản game và chuyện gì đã xảy ra. Chúng tôi thường trả lời trong vài ngày.
+Cần giúp đỡ, muốn báo lỗi hay góp ý? Hãy gửi email tới [danhhuongvn@gmail.com](mailto:danhhuongvn@gmail.com) hoặc mở một mục mới tại [trang Issues](https://github.com/huongtran84/neatnik-privacy/issues/new) và ghi rõ máy bạn dùng (ví dụ iPhone 15, iOS 26 hoặc Samsung A54, Android 15), phiên bản game và chuyện gì đã xảy ra. Chúng tôi thường trả lời trong vài ngày.
 
 ## Câu hỏi thường gặp
 
@@ -36,7 +36,7 @@ Xem thêm: [Chính sách quyền riêng tư](../) · [Điều khoản sử dụn
 
 # Neatnik – Support
 
-Need help, found a bug, or have an idea? Open a new issue on the [Issues page](https://github.com/huongtran84/neatnik-privacy/issues/new). Please tell us your device (for example iPhone 15 on iOS 26, or Samsung A54 on Android 15), the game version and what happened. We usually reply within a few days.
+Need help, found a bug, or have an idea? Email [danhhuongvn@gmail.com](mailto:danhhuongvn@gmail.com) or open a new issue on the [Issues page](https://github.com/huongtran84/neatnik-privacy/issues/new). Please tell us your device (for example iPhone 15 on iOS 26, or Samsung A54 on Android 15), the game version and what happened. We usually reply within a few days.
 
 ## Frequently asked questions
 

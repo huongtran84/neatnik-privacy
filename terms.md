@@ -51,7 +51,7 @@ Chúng tôi có thể sửa điều khoản này. Ngày cập nhật ở đầu 
 
 ## 11. Liên hệ
 
-Câu hỏi về điều khoản này, xin gửi tại [trang Issues](https://github.com/huongtran84/neatnik-privacy/issues/new). Xem thêm trang [Hỗ trợ](../support/).
+Câu hỏi về điều khoản này, xin gửi tới [danhhuongvn@gmail.com](mailto:danhhuongvn@gmail.com) hoặc tại [trang Issues](https://github.com/huongtran84/neatnik-privacy/issues/new). Xem thêm trang [Hỗ trợ](../support/).
 
 ---
 
@@ -103,4 +103,4 @@ These terms are governed by the laws of Vietnam, except where the consumer prote
 
 ## 11. Contact
 
-Questions about these terms can be sent through the [Issues page](https://github.com/huongtran84/neatnik-privacy/issues/new). See also the [Support](../support/) page.
+Questions about these terms can be sent to [danhhuongvn@gmail.com](mailto:danhhuongvn@gmail.com) or through the [Issues page](https://github.com/huongtran84/neatnik-privacy/issues/new). See also the [Support](../support/) page.
